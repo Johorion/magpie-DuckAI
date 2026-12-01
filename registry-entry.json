@@ -1,0 +1,11 @@
+{
+  "package": "@johorionmagpie-duckai",
+  "name": "Duck.ai",
+  "providers": [
+    "duckai"
+  ],
+  "summary": {
+    "en": "Six anonymous chat models plus one text-to-image model (duckai/gpt-image-2-5) — no account and no API key at any point.",
+    "zh": "6 个免登录对话模型，加 1 个文生图模型（duckai/gpt-image-2-5）；账号与 API key 都不用。"
+  }
+}
